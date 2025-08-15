@@ -1,0 +1,77 @@
+.navi {
+    background-color: bisque;
+    padding: 5px 35px;
+    height: 10vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navi ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navi ul li {
+    list-style: none;
+    padding: 0 10px;
+    font-size: larger;
+    font-weight: 400;
+}
+
+.navi .icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+.icons .btn_2 {
+    padding: 0 10px;
+}
+
+.toolbar {
+    margin-right: 15px;
+    background-color: black;
+    width: 40px;
+    height: 3px;
+    position: relative;
+    display: flex;
+    align-self: center;
+
+}
+
+.toolbar::after {
+    content: '';
+    background-color: black;
+    width: 40px;
+    height: 3px;
+    position: absolute;
+    bottom: -12px;
+
+}
+
+.cont {
+    width: 50%;
+    height: 50%;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    z-index:1000 ;
+    visibility: hidden;
+}
+
+.cont ul li {
+    list-style: none;
+    color: #777;
+}
+
+.cont ul .tit_1 {
+    font-size: larger;
+    font-weight: 700;
+    color: black;
+}
+
